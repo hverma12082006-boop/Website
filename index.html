@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaTech | Modern Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: rgba(0,0,0,0.5);
+  position: fixed;
+  width: 100%;
+  backdrop-filter: blur(10px);
+}
+
+nav h2 {
+  color: #38bdf8;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  max-width: 500px;
+  margin-bottom: 30px;
+  color: #cbd5e1;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(56,189,248,0.4);
+}
+
+/* FEATURES */
+.features {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.features h2 {
+  margin-bottom: 50px;
+  font-size: 2rem;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  width: 280px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #334155;
+}
+
+/* CONTACT */
+.contact {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>NovaTech</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>Build the Future with <span>Innovation</span></h1>
+  <p>We create scalable, modern and high-performance digital solutions for businesses worldwide.</p>
+  <button onclick="scrollToSection()">Get Started</button>
+</section>
+
+<section class="features" id="features">
+  <h2>Our Features</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>⚡ Fast Performance</h3>
+      <p>Optimized and lightning fast applications.</p>
+    </div>
+    <div class="card">
+      <h3>🔒 Secure</h3>
+      <p>Enterprise-grade security and reliability.</p>
+    </div>
+    <div class="card">
+      <h3>🌍 Global Reach</h3>
+      <p>Deployed worldwide using modern cloud platforms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea rows="4" placeholder="Your Message"></textarea>
+  <button onclick="submitForm()">Send Message</button>
+</section>
+
+<footer>
+  © 2026 NovaTech. All Rights Reserved.
+</footer>
+
+<script>
+function scrollToSection() {
+  document.getElementById("features").scrollIntoView({behavior: "smooth"});
+}
+
+function submitForm() {
+  alert("Message Sent Successfully 🚀");
+}
+</script>
+
+</body>
+</html>
